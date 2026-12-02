@@ -82,11 +82,6 @@ Escaneie o QR Code com o Expo Go (Android) ou com a câmera (iOS). Para abrir no
 | `npm run typecheck` | Checa os tipos do TypeScript |
 | `npm run lint` | Roda o ESLint |
 
-## Próximos passos
-
-- Lembretes com notificações
-- Tema escuro
-- Sincronização na nuvem com login
 
 ## Autora
 
